@@ -5,3 +5,5 @@
 ^(.+\.)?ampproject\.org$
 (\.|^)stun[0-9]?\.l\.google\.com$
 (\.|^)cl[0-9]\.apple\.com$
+(\.|^)px-cloud\.net$
+(\.|^)px-cdn\.net$
